@@ -1,0 +1,9 @@
+{
+  "name": "Мой ритм — трекер привычек",
+  "short_name": "Мой ритм",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f6f7f1",
+  "theme_color": "#f6f7f1",
+  "lang": "ru"
+}
